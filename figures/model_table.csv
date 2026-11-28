@@ -1,0 +1,6 @@
+Model,Train score,Test score,Gap (train - test)
+Random Forest + ratio features (earlier best model),1.0,0.772,0.228
+"MLP (16, 8) – scaled",0.947,0.691,0.256
+"MLP (16, 8) – unscaled",0.692,0.699,-0.007
+"MLP (8,) – scaled",0.845,0.797,0.048
+"MLP (32, 16) – scaled",0.974,0.74,0.234
